@@ -1,0 +1,174 @@
+body{
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+.header1{
+    height: 100vh;
+    background-image: url("cecytotrans.png");
+    background-color: darkseagreen;
+    background-repeat: no-repeat;
+    background-size: 45%;
+    background-position: right center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: left center;
+    justify-content: center;
+    text-align: center;
+}
+
+.header2{
+    height: 105vh;
+    background: linear-gradient(to bottom, darkseagreen, #ffffff);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 40px;
+    font-size: 32px;
+    color: #2e7d32;
+    gap: 40px;
+}
+.verde{
+    color: forestgreen;
+}
+
+.blanco{
+    color: white;
+}
+h1{
+    font-family: 'Roboto', sans-serif;
+    font-size: 40px;
+    align-items: flex-start;
+    text-align: left;
+    padding-left: 80px;
+}
+p{
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+    align-items: flex-start;
+    text-align: left;
+    padding-left: 80px;
+}
+
+/* COLUMNAS */
+.lado-izq,
+.lado-der{
+    width: 60%;
+    margin-top: 400px;
+    display: flex;
+    justify-content: center;
+    flex: 1;
+}
+
+/* VIDEO */
+.lado-izq video{
+    width: 100%;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+}
+
+/* FORMULARIO BURBUJA */
+.form-burbuja{
+    background: white;
+    padding: 15px;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 4700px;
+    max-width: 87%;
+    font-family: 'Poppins', sans-serif;
+    padding-top: 5px;
+    margin-top: -20px;
+}
+
+.form-burbuja h2{
+    text-align: center;
+    color: #2e7d32;
+}
+
+/* INPUTS */
+.form-burbuja input,
+.form-burbuja select,
+.form-burbuja textarea{
+    padding: 4px 10px;
+    border-radius: 10px;
+    border: none;
+    background: #f1f8e9;
+    font-size: 13px;
+    outline: none;
+}
+
+/* BOTÓN BURBUJA */
+.form-burbuja button{
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(135deg, #66bb6a, #43a047);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.25);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.form-burbuja button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.3);
+}
+.burbuja-info {
+  margin-top: 20px;
+  padding: 15px 25px;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 25px;          /* efecto burbuja */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  width: fit-content;
+  text-align: center;
+  margin-left: auto;
+  margin-right: 85%;
+}
+
+.burbuja-info p {
+  margin: 6px 0;
+  padding: 0;
+  font-size: 18px;
+  color: seagreen;
+  font-weight: 500;
+}
+.lado-izq {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.lado-der{
+    justify-content: flex-end;
+}
+.tiktok-embed {
+  margin-top: 0 !important;
+}
+.btn-tiktok {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 24px;
+
+  background: rgba(46, 139, 87, 0.85); /* verde burbuja */
+  color: white;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+
+  border-radius: 30px; /* 👈 forma de burbuja */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+  transition: all 0.3s ease;
+}
+.btn-tiktok:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.3);
+  background: seagreen;
+}
+

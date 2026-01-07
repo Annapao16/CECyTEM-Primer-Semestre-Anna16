@@ -1,0 +1,48 @@
+body{
+    background: linear-gradient(to bottom, azure, darkseagreen);
+    background-image: url("cecytem-logo.png");
+    background-color: honeydew;
+    background-repeat: no-repeat;
+    background-size: 30%;
+    background-position: right center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: left center;
+    justify-content: center;
+    text-align: center;
+}
+.pagina h1{
+    margin-bottom: 50px;
+    font-size: 40px;
+    color: seagreen;
+    opacity: 0;
+    transform: translateY(-30px);
+    animation: aparecer 1.2s ease-out forwards;
+    font-family: 'Poppins', sans-serif;
+    text-align: left;
+}
+@keyframes aparecer{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.texto h1{
+    font-size: 20px;
+    color: seagreen;
+    font-family: 'Poppins', sans-serif;
+    text-align: left;
+    padding-left: 80px;
+    align-items: flex-start;
+}
+.texto p{
+    font-size: 25px;
+    color: seagreen;
+    font-family: 'Roboto', sans-serif;
+    align-items: left center;
+    text-align: justify;
+    padding-left: 80px;
+    align-items: flex-start;
+    max-width: 65%;
+}
